@@ -3,6 +3,7 @@
     "cypress": "^12.6.0"
   },
   "scripts": {
-    "cypress": "cypress open"
+    "cypress": "cypress open",
+    "test": "cypress run"
   }
 }
